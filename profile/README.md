@@ -26,7 +26,7 @@ Independent project repositories keep their own release schedules, licenses, and
 
 | Project | Focus | Platforms | Status | Links |
 | --- | --- | --- | --- | --- |
-| **Axiom** | Agent-first endpoint security, local firewall rules, Privacy Shield DNS, and optional Blackbox/DKG guardrails | Windows x64, macOS & Linux *(previews)* | Active development *(not audited)* | [Site](https://opendkg.org/axiom/) · [Releases](https://github.com/OpenDKG/Axiom/releases/latest) · [Source](https://github.com/OpenDKG/Axiom) |
+| **IronShroud** | Agent-first endpoint security, local firewall rules, Privacy Shield DNS, and optional Blackbox/DKG guardrails | Windows x64, macOS & Linux *(previews)* | Active development *(not audited)* | [Site](https://opendkg.org/ironshroud/) · [Releases](https://github.com/OpenDKG/IronShroud/releases/latest) · [Source](https://github.com/OpenDKG/IronShroud) |
 | **OpenDKG Desktop** | Local-first AI gateway (`127.0.0.1:4820`), shared 3-layer agent memory, Privacy Shield, Spend Guard, and self-custody OT-RFC-27 hub | Windows, macOS, Linux | `v0.5.0` · Active development | [Site](https://opendkg.org/desktop/) |
 | **DKG Graph Local** | Zero-gas neuro-symbolic knowledge vault powered by OriginTrail DKG `v10.1.2` Working Memory, WASM Graph Computer, Privacy Split proofs, and MCP `:3847` | Windows x64 *(macOS & Linux planned)* | `v0.5.0-pre` · Active development | [Site](https://opendkg.org/graph/) |
 | **VerityTrail** | Local-first security assurance lab with SHA-256 snapshots, CWE SAST & CycloneDX 1.5 SBOMs, isolated WSL2/VM checks, and read-only Blackbox-guarded AI audits | Windows x64 | `RC 0.1.0` · Active development | [Site](https://opendkg.org/veritytrail/) |
